@@ -1,0 +1,1 @@
+// Funciones de análisis de ventas.
